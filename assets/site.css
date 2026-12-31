@@ -1,0 +1,31 @@
+@font-face{font-family:Anton;src:url(fonts/anton.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Roboto;src:url(fonts/roboto.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Roboto;src:url(fonts/roboto-bold.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--carvao:#170D10;--noite:#09090F;--brasa:#B30A00;--laranja:#FF6800;--ambar:#FFB500;--creme:#FFF8E6;--cinza:#ACBFBF;--linha:#3a2a2e;--lado:clamp(16px,4vw,48px)}
+*{box-sizing:border-box}html{color-scheme:dark;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--carvao);color:var(--creme);font:400 1.0625rem/1.65 Roboto,Arial,sans-serif}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.15;text-wrap:balance;margin:0}
+a{color:var(--ambar);text-underline-offset:.2em}a:focus-visible{outline:3px solid var(--ambar);outline-offset:3px}
+svg{display:block}.pular{position:absolute;left:-999px}.pular:focus{left:8px;top:8px;background:var(--creme);color:var(--carvao);padding:8px 16px;z-index:9}
+.topo{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 32px;padding:16px var(--lado);background:var(--noite)}
+.marca svg{width:176px;height:auto}.topo nav{display:flex;flex-wrap:wrap;gap:0 24px}
+.topo nav a{color:var(--creme);text-decoration:none;padding:10px 0}.topo nav a:hover,.topo nav a[aria-current]{color:var(--ambar)}
+.capa{width:100%;height:auto;aspect-ratio:16/10}
+.abre a{display:grid;grid-template-columns:1.1fr 1fr;color:inherit;text-decoration:none;background:var(--noite)}
+.abre .capa{height:100%;min-height:440px;aspect-ratio:auto}.abre a>div{padding:48px var(--lado);align-self:center}
+.abre h1{font-size:clamp(2.4rem,5vw,4.25rem);max-width:11em}.abre p{max-width:34em}.cta{border-top:3px solid var(--laranja);padding-top:16px;margin-top:32px}.cta strong{display:block}.cta span{color:var(--ambar);text-decoration:underline;text-underline-offset:.2em}
+.bloco{max-width:1240px;margin:auto;padding:56px var(--lado)}.bloco>h1{font-size:clamp(2.4rem,5vw,3.5rem)}.bloco>h2,.faixa h2{font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:24px}.bloco .grade+h2{margin-top:56px}.intro{max-width:40em;margin:12px 0 40px}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:40px 28px}.duas{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.card a{display:block;color:inherit;text-decoration:none}.card h3{font-size:1.35rem;line-height:1.25}.card div{padding-top:14px}.card p{margin:8px 0 0}.card a:hover h3{color:var(--ambar)}
+p.obra{margin:0 0 6px;color:var(--cinza);font-size:.9375rem}.mais{margin:40px 0 0}
+.faixa{background:var(--noite)}
+.canal p{max-width:36em;margin:0 0 24px}.bt{display:inline-block;background:var(--laranja);color:var(--carvao);font-weight:700;text-decoration:none;padding:12px 20px}.bt:hover{background:var(--ambar)}
+.texto>header{background:var(--noite);padding-bottom:32px}.texto>header .capa{aspect-ratio:16/7}
+.col{max-width:calc(42rem + 2*var(--lado));margin:auto;padding:0 var(--lado)}.texto>header .col{padding-top:32px}.texto>header p.obra{margin-top:24px}
+.texto h1{font-size:clamp(2rem,4.6vw,3.1rem)}.resumo{font-size:1.25rem;line-height:1.5;margin:16px 0}.meta{color:var(--cinza);font-size:.9375rem;margin:0}
+.spoiler{background:var(--brasa);color:#fff;padding:12px 16px;margin:20px 0 0}
+.corpo{padding-top:24px;padding-bottom:24px;font-size:1.125rem;line-height:1.75}.corpo h2{font-size:1.65rem;margin:2.2em 0 .6em}.corpo p,.corpo ul,.corpo ol,.corpo dl{margin:0 0 1.2em}.corpo li{margin-bottom:.5em}.corpo li::marker{color:var(--laranja)}
+.corpo dt{font-weight:700;color:var(--ambar);margin-top:1em}.corpo dd{margin:0}.ver{margin-top:2.5em!important}.fontes{font-size:1rem}
+.simples{padding:32px 0 56px}
+.rodape{background:var(--noite);color:var(--cinza);font-size:.9375rem}.rodape>div{max-width:1240px;margin:auto;padding:40px var(--lado)}.rodape p{margin:0 0 16px;max-width:46em}.rodape nav{display:flex;flex-wrap:wrap;gap:4px 24px;margin-bottom:16px}.rodape a{color:var(--creme);padding:6px 0}
+@media(max-width:760px){.abre a{grid-template-columns:1fr}.abre .capa{min-height:0;height:auto;aspect-ratio:16/10}.abre a>div{padding:28px var(--lado) 36px}.topo nav{gap:0 18px}.bloco{padding-block:40px}}
