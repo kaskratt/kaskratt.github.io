@@ -1,0 +1,38 @@
+name: Publicar site
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fontes
+        run: |
+          mkdir -p assets/fonts
+          npm install --silent --no-save --prefix /tmp/f @fontsource/anton@5 @fontsource/roboto@5
+          F=/tmp/f/node_modules/@fontsource
+          cp $F/anton/files/anton-latin-400-normal.woff2 assets/fonts/anton.woff2
+          cp $F/roboto/files/roboto-latin-400-normal.woff2 assets/fonts/roboto.woff2
+          cp $F/roboto/files/roboto-latin-700-normal.woff2 assets/fonts/roboto-bold.woff2
+      - name: Montar
+        run: |
+          sudo apt-get install -y -q librsvg2-bin
+          python3 src/build.py https://kaskratt.github.io
+          rsvg-convert -w 1200 assets/og.svg -o assets/og.png
+          mkdir _site
+          cp -r index.html 404.html ads.txt robots.txt sitemap.xml artigos assets contato privacidade sobre termos _site/
+      - uses: actions/upload-pages-artifact@v3
+      - id: deploy
+        uses: actions/deploy-pages@v4
