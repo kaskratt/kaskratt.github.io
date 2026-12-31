@@ -91,10 +91,9 @@ simples("sobre","Sobre o Kaskratt","Quem faz o Kaskratt, como os textos são esc
 <h2>Como o site se mantém</h2><p>O site pode exibir anúncios do Google AdSense. Anunciantes não escolhem os temas nem leem os textos antes da publicação.</p>
 <p><a class="bt" href="{CANAL}" rel="noopener">Conhecer o canal</a></p>''')
 simples("contato","Contato","Como falar com o Kaskratt sobre correções, sugestões e direitos autorais.",f'''
-<p>O caminho mais rápido é o canal no YouTube. Deixe um comentário no Short mais recente ou em uma publicação da aba Posts.</p>
+<p>Escreva para <a href="mailto:jogosepodcastsinc961@gmail.com">jogosepodcastsinc961@gmail.com</a>. Se preferir, deixe um comentário no Short mais recente do canal.</p>
 <p><a class="bt" href="{CANAL}" rel="noopener">Falar pelo canal</a></p>
-<!-- EMAIL -->
-<h2>O que incluir na mensagem</h2><ul><li><strong>Correção:</strong> o título do artigo, o trecho e o capítulo ou episódio que mostra o certo.</li><li><strong>Sugestão de tema:</strong> a obra e a cena que deixou você com dúvida.</li><li><strong>Direitos autorais:</strong> o endereço da página, o material em questão e como você representa o titular.</li><li><strong>Privacidade:</strong> o que você quer saber ou apagar. Não escreva dados pessoais em comentários públicos.</li></ul>''')
+<h2>O que incluir na mensagem</h2><ul><li><strong>Correção:</strong> o título do artigo, o trecho e o capítulo ou episódio que mostra o certo.</li><li><strong>Sugestão de tema:</strong> a obra e a cena que deixou você com dúvida.</li><li><strong>Direitos autorais:</strong> o endereço da página, o material em questão e como você representa o titular.</li><li><strong>Privacidade:</strong> o que você quer saber ou apagar. Use o e-mail, e não os comentários públicos.</li></ul>''')
 simples("privacidade","Política de privacidade","Quais dados e cookies são usados no site do Kaskratt e como controlar os anúncios.",f'''
 <p>Atualizada em {DB}.</p>
 <p>Esta página explica quais dados são tratados quando você visita o site do Kaskratt, considerando a Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018).</p>
@@ -105,7 +104,7 @@ simples("privacidade","Política de privacidade","Quais dados e cookies são usa
 <h2>Como bloquear cookies</h2><p>Você pode apagar ou bloquear cookies nas configurações do navegador. O site continua funcionando normalmente.</p>
 <h2>Links externos</h2><p>Há links para o YouTube e para fontes dos artigos. Ao abri-los, vale a política de privacidade de cada site.</p>
 <h2>Crianças e adolescentes</h2><p>O conteúdo é voltado a fãs de anime em geral. Não coletamos dados de menores de forma intencional.</p>
-<h2>Seus direitos</h2><p>A LGPD garante acesso, correção e eliminação de dados pessoais, entre outros direitos. Para dados tratados pelo Google ou pelo GitHub, use os canais dessas empresas. Para falar conosco, veja a <a href="/contato/">página de contato</a>.</p>
+<h2>Seus direitos</h2><p>A LGPD garante acesso, correção e eliminação de dados pessoais, entre outros direitos. Para dados tratados pelo Google ou pelo GitHub, use os canais dessas empresas. Para falar conosco, escreva para <a href="mailto:jogosepodcastsinc961@gmail.com">jogosepodcastsinc961@gmail.com</a>.</p>
 <h2>Mudanças</h2><p>Se esta política mudar, a data no topo será atualizada.</p>''')
 simples("termos","Termos de uso","Regras de uso do site do Kaskratt, direitos sobre os textos e responsabilidade.",f'''
 <p>Atualizados em {DB}.</p>
